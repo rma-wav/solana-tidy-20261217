@@ -1,0 +1,11 @@
+{
+  "name": "solana-tidy-20261217",
+  "version": "1.0.0",
+  "description": "Median-gated relative-strength bot with cash brake for hourly Solana bars on make.fun",
+  "type": "module",
+  "main": "main.ts",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  }
+}
